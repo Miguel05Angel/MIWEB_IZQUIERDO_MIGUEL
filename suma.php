@@ -8,7 +8,7 @@
 </head>
 <body>
     <div class="container">
-        <h1>➕ "Resta" DE 2 NÚMEROS</h1>
+        <h1>➕ "Resta 2 Numero ( esto e smodificado)"</h1>
         
         <form method="POST" class="form">
             <div class="input-group">
